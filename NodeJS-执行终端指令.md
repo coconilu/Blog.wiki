@@ -15,3 +15,8 @@ child_process.execFile(file[, args][, options][, callback])
 它们的区别是：
 1. `exec`会衍生一个 shell 并在 shell 上运行命令，当完成时会传入 stdout 和 stderr 到回调函数。
 2. 而`execFile`直接运行命令，且无需先衍生 shell。
+
+现在的很多项目工具都是使用了NodeJS提供的这些API，比如：
+
+1. webpack
+2. bower
