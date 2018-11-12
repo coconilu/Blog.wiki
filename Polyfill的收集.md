@@ -5,7 +5,7 @@ if (!Function.prototype.bind) {
     if (typeof this !== 'function') {
       throw new TypeError('Function.prototype.bind - what is trying to be bound is not callable');
     }
-    // 维护4个变量：当前函数的this、参数、返回的函数、用于维护原型关系的空函数
+    // 维护4个变量：当前函数（也就是this）、参数、返回的函数、用于维护原型关系的空函数
     var aArgs   = Array.prototype.slice.call(arguments, 1),
         fToBind = this,
         fNOP    = function() {},
